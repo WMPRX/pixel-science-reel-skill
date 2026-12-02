@@ -387,6 +387,24 @@ def render_project(project_dir: Path) -> Path:
                 elif t < 3.3:
                     u = (t - 2.4) / 0.9
                     draw_sprite(frame, spr_u if ((int(t * fps) // 2) % 2 == 0) else spr_d, pal, tx - 170 * u, (ty - 16) - 130 * u, px=3, flip=True)
+            elif actor == "splinter":
+                # Wooden shard drops in at an angle, jabs the skin and stays embedded
+                dx, dy = 0.5, -0.87
+                bx, by = tx + 10, ty + 1
+                if t < 1.1:
+                    u = t / 1.1
+                    u = u * u
+                    cx_, cy_ = bx + 70 * (1 - u), by - 110 * (1 - u)
+                    vis = 22
+                else:
+                    cx_, cy_, vis = bx, by, 22 if t < 1.3 else 13
+                    if 1.1 <= t <= 1.35:
+                        for ang in (-2.6, -2.0, -1.1, -0.5):
+                            draw.line([(bx, by - 1), (bx + int(9 * math.cos(ang)), by - 1 + int(9 * math.sin(ang)))], fill=(255, 255, 255, 255), width=1)
+                ex, ey = cx_ + dx * vis, cy_ + dy * vis
+                draw.line([(cx_, cy_), (ex, ey)], fill=(60, 34, 16, 255), width=5)
+                draw.line([(cx_, cy_), (ex, ey)], fill=(150, 98, 50, 255), width=3)
+                draw.line([(cx_ + 1, cy_), (ex + 1, ey)], fill=(206, 150, 84, 255), width=1)
             elif actor == "mallet" and t < 1.8:
                 # Wooden mallet bonk + comic impact rays
                 if t < 0.9:
@@ -471,8 +489,13 @@ def render_project(project_dir: Path) -> Path:
                 tip_y = int((cap_y0 - 8) * (1.0 - (t - 8.6) / 0.85))
                 pulsing = False
             cx = NW // 2
-            draw.rectangle([cx - 2, 0, cx + 1, tip_y], fill=(26, 20, 34, 255))
-            draw.rectangle([cx - 1, 0, cx - 1, tip_y], fill=(78, 66, 94, 255))
+            if actor == "splinter":
+                draw.rectangle([cx - 3, 0, cx + 2, tip_y], fill=(60, 34, 16, 255))
+                draw.rectangle([cx - 2, 0, cx + 1, tip_y], fill=(150, 98, 50, 255))
+                draw.rectangle([cx - 1, 0, cx - 1, tip_y], fill=(206, 150, 84, 255))
+            else:
+                draw.rectangle([cx - 2, 0, cx + 1, tip_y], fill=(26, 20, 34, 255))
+                draw.rectangle([cx - 1, 0, cx - 1, tip_y], fill=(78, 66, 94, 255))
             if pulsing:
                 py = int((t * 140) % max(10, tip_y))
                 draw.rectangle([cx - 2, py, cx + 1, min(tip_y, py + 6)], fill=(*p_inner, 255))

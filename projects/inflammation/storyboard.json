@@ -19,19 +19,19 @@
   },
   "macro_config": {
     "target_xy": [
-      148,
-      294
+      122,
+      262
     ],
-    "actor": "none",
+    "actor": "splinter",
     "bump_color": [
       236,
       70,
       64
     ],
-    "bump_max_radius": 13,
+    "bump_max_radius": 12,
     "zoom_target_norm": [
-      0.58,
-      0.61
+      0.5,
+      0.55
     ]
   },
   "micro_config": {
@@ -178,12 +178,12 @@
       "end": 27.8,
       "text": "HEALED",
       "anchor": [
-        0.54,
-        0.62
+        0.5,
+        0.55
       ],
       "label_pos": [
-        0.38,
-        0.24
+        0.52,
+        0.2
       ],
       "type_speed": 18
     }
