@@ -1,0 +1,248 @@
+{
+  "topic": "Bee Sting",
+  "slug": "bee_sting",
+  "mechanism": "puncture",
+  "caption": "How Bee Stings Work #animation #science #medical #8bit #bee",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "total_duration": 28.0,
+  "audio": {
+    "bgm_mood": "tense",
+    "bgm_file": null,
+    "bgm_volume": 0.85,
+    "sfx_volume": 1.0
+  },
+  "assets": {
+    "macro_clean": "frames/macro_clean.png",
+    "micro_clean": "frames/micro_clean.png"
+  },
+  "macro_config": {
+    "target_xy": [
+      148,
+      294
+    ],
+    "actor": "bee",
+    "bump_color": [
+      232,
+      84,
+      70
+    ],
+    "bump_max_radius": 11,
+    "zoom_target_norm": [
+      0.58,
+      0.61
+    ]
+  },
+  "micro_config": {
+    "capillary_y_base": 294.0,
+    "epidermis_y": 142,
+    "lymph_x": 233,
+    "particle_color_outer": [
+      116,
+      214,
+      34
+    ],
+    "particle_color_inner": [
+      198,
+      255,
+      86
+    ],
+    "swell_amp": 22.0,
+    "swell_redness": 1.0,
+    "macrophage_count": 5,
+    "nerve_xy": [
+      48,
+      232
+    ]
+  },
+  "hud_events": [
+    {
+      "start": 1.4,
+      "end": 4.0,
+      "icon": "FF",
+      "text": "5 MIN"
+    },
+    {
+      "start": 4.2,
+      "end": 9.4,
+      "icon": "PLAY",
+      "text": "SLOW"
+    },
+    {
+      "start": 9.6,
+      "end": 14.9,
+      "icon": "FF",
+      "text": "10 MIN"
+    },
+    {
+      "start": 15.1,
+      "end": 20.4,
+      "icon": "FF",
+      "text": "12 HR"
+    },
+    {
+      "start": 20.6,
+      "end": 24.4,
+      "icon": "FF",
+      "text": "DAY 2"
+    }
+  ],
+  "callouts": [
+    {
+      "start": 4.5,
+      "end": 6.9,
+      "text": "BARBED STINGER LODGES",
+      "anchor": [
+        0.5,
+        0.42
+      ],
+      "label_pos": [
+        0.08,
+        0.16
+      ],
+      "type_speed": 28
+    },
+    {
+      "start": 7.0,
+      "end": 9.4,
+      "text": "VENOM PUMPS IN",
+      "anchor": [
+        0.51,
+        0.53
+      ],
+      "label_pos": [
+        0.12,
+        0.16
+      ],
+      "type_speed": 28
+    },
+    {
+      "start": 10.0,
+      "end": 12.3,
+      "text": "HISTAMINE SWELLS SKIN",
+      "anchor": [
+        0.5,
+        0.29
+      ],
+      "label_pos": [
+        0.1,
+        0.16
+      ],
+      "type_speed": 28
+    },
+    {
+      "start": 12.4,
+      "end": 14.8,
+      "text": "NERVES SCREAM PAIN",
+      "anchor": [
+        0.36,
+        0.46
+      ],
+      "label_pos": [
+        0.12,
+        0.16
+      ],
+      "type_speed": 28
+    },
+    {
+      "start": 15.6,
+      "end": 20.2,
+      "text": "MACROPHAGES CLEAR VENOM",
+      "anchor": [
+        0.52,
+        0.51
+      ],
+      "label_pos": [
+        0.06,
+        0.16
+      ],
+      "type_speed": 26
+    },
+    {
+      "start": 21.1,
+      "end": 24.2,
+      "text": "LYMPH DRAINS FLUID",
+      "anchor": [
+        0.87,
+        0.54
+      ],
+      "label_pos": [
+        0.16,
+        0.16
+      ],
+      "type_speed": 26
+    },
+    {
+      "start": 25.3,
+      "end": 27.8,
+      "text": "HEALED",
+      "anchor": [
+        0.54,
+        0.62
+      ],
+      "label_pos": [
+        0.38,
+        0.24
+      ],
+      "type_speed": 18
+    }
+  ],
+  "sfx_events": [
+    {
+      "time": 0.2,
+      "type": "buzz",
+      "duration": 1.2
+    },
+    {
+      "time": 1.3,
+      "type": "sting",
+      "duration": 0.25
+    },
+    {
+      "time": 3.8,
+      "type": "zoom_in",
+      "duration": 0.45
+    },
+    {
+      "time": 4.5,
+      "type": "typewriter",
+      "duration": 0.7
+    },
+    {
+      "time": 5.3,
+      "type": "pump",
+      "duration": 2.4
+    },
+    {
+      "time": 9.6,
+      "type": "swell",
+      "duration": 1.8
+    },
+    {
+      "time": 10.0,
+      "type": "typewriter",
+      "duration": 0.7
+    },
+    {
+      "time": 15.2,
+      "type": "chomp_seq",
+      "duration": 4.2
+    },
+    {
+      "time": 20.7,
+      "type": "drain",
+      "duration": 3.0
+    },
+    {
+      "time": 24.1,
+      "type": "zoom_out",
+      "duration": 0.45
+    },
+    {
+      "time": 25.3,
+      "type": "healed_chime",
+      "duration": 1.5
+    }
+  ]
+}
